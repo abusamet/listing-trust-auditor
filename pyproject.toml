@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="listing-trust-auditor"
+version="0.1.0"
+description="Audit Bangladesh F-commerce product posts for hidden prices and missing trust details (EN/BN), offline and zero-dependency."
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+keywords=["bangladesh","f-commerce","facebook","listing","trust","bangla"]
+[project.scripts]
+listing-trust-auditor="listing_trust_auditor.cli:main"
+[tool.setuptools]
+packages=["listing_trust_auditor"]
