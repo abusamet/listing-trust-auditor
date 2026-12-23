@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<rect width="1280" height="300" fill="#0A1428"/>
+<g font-family="Verdana,sans-serif" font-size="21" fill="#FFFFFF" text-anchor="middle">
+<rect x="40" y="110" width="240" height="80" rx="14" fill="#12264d" stroke="#FFC247"/><text x="160" y="145">posts.csv / --text</text><text x="160" y="172" font-size="16" fill="#C9D4E8">seller's own posts</text>
+<rect x="380" y="110" width="240" height="80" rx="14" fill="#12264d" stroke="#FFC247"/><text x="500" y="145">10 trust checks</text><text x="500" y="172" font-size="16" fill="#C9D4E8">EN / BN / Banglish</text>
+<rect x="720" y="110" width="240" height="80" rx="14" fill="#12264d" stroke="#FFC247"/><text x="840" y="145">Score + verdict</text><text x="840" y="172" font-size="16" fill="#C9D4E8">READY / FIX / REWRITE</text>
+<rect x="1020" y="110" width="220" height="80" rx="14" fill="#12264d" stroke="#FFC247"/><text x="1130" y="145">Fix lines + rewrite</text><text x="1130" y="172" font-size="16" fill="#C9D4E8">EN/BN, JSON, CSV</text>
+</g>
+<g stroke="#FFC247" stroke-width="3"><path d="M280 150 H375"/><path d="M620 150 H715"/><path d="M960 150 H1015"/></g>
+<text x="640" y="60" font-family="Verdana,sans-serif" font-size="26" fill="#FFC247" text-anchor="middle">How it works — fully offline, zero dependencies</text>
+</svg>
